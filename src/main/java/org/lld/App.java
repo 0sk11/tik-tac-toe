@@ -1,5 +1,7 @@
 package org.lld;
 
+import org.lld.game.Main;
+
 /**
  * Hello world!
  *
@@ -8,6 +10,7 @@ public class App
 {
     public static void main( String[] args )
     {
-        System.out.println( "Hello World!" );
+        Main main = new Main();
+        main.play();
     }
 }
